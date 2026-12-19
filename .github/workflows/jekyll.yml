@@ -40,7 +40,7 @@ jobs:
           # Changed from '3.4.1' to '3.4' to allow fetching available prebuilt 3.4.x binaries
           ruby-version: '3.4'
           bundler-cache: true
-          cache-version: 0
+          cache-version: 1
 
       - name: Fix Gemfile.lock Platform Mismatch
         run: bundle lock --add-platform x86_64-linux
