@@ -39,7 +39,7 @@ locations:
 
 ## Publications
 
-van Kuyck, Kristina. "From iconoclasm to dialogue? Toward an alternative recontextualisation of Soviet monuments in the Baltic states." *Journal of Baltic Studies*, 26 Nov. 2026 [DOI](https://doi.org/10.1080/01629778.2026.2769774).  
+Kuyck, Kristina van. "From iconoclasm to dialogue? Toward an alternative recontextualisation of Soviet monuments in the Baltic states." *Journal of Baltic Studies*, 26 Nov. 2026 [DOI](https://doi.org/10.1080/01629778.2026.2769774).  
 <details markdown="1"><summary>Abstract</summary>
 This article examines the alternative recontextualization of contested Soviet monuments in Lithuania, Latvia, and Estonia. The article discusses the waves of iconoclasm that emerged from the restoration of Baltic independence in the early 1990s to the renewed removals following Russia’s full-scale invasion of Ukraine in 2022, demonstrating both the limits of monument removal and the need for more creative approaches to contested heritage. The analysis focuses on three case studies from across the Baltic states that deal with contested monuments dedicated to cultural figures. The article argues that alternative recontextualization can create an agonistic space, allowing for reflection and discussion about contested pasts. By doing so, it contributes to a broader understanding of how creative means can reframe contested heritage beyond the binaries of removal and preservation.
 </details>  
@@ -140,6 +140,7 @@ The Soviet recognition of Baltic independence represents a unique precedent in S
 [link](https://www.tandfonline.com/toc/rbal20/57/4?volume=57&vol=57&issue=4&publicationCode=rbal20&doi=10.1080%2Frbal20.v057.i04)  
 
 *Lithuanian Historical Studies*, Vol. 20, No. 1 (December 2026).  
+<details markdown="1"><summary>TOC</summary>
 * Kamil Frejlich — *Canine Servants: Hunting Dogs and their Living Conditions on the Radziwiłł Estates in the 18th Century*  
 * Mindaugas Klovas — *Vilnius City Income and Expenses: The Gate Tax from the 16th to the 18th Centuries*  
 * Darius Staliūnas — *The Successes and Failures of Russian Nationality Policy in the Late Imperial Period (The Case of Lithuania and Belarus)*  
@@ -159,6 +160,7 @@ The Soviet recognition of Baltic independence represents a unique precedent in S
 * Emanuel-Marius Grec — *Gintarė Malinauskaitė. The Holocaust and Soviet War Crimes Trials in the Cold War Context: The 1964 Klaipėda War Crimes Trial*  
 * Valdemaras Klumbys — *Benjamin Nathans. To the Success of Our Hopeless Cause: The Many Lives of the Soviet Dissident Movement*  
 * Arūnas Streikus — *Mark Harrison. Secret Leviathan: Secrecy and State Capacity under Soviet Communism*  
+</details>  
 [<span style="background-color: #5a96d0; color: white; padding: 0.25em 0.4em; border-radius: 0.25rem; font-size: 75%; line-height: 1;">Open Access</span>](https://brill.com/view/journals/lhs/30/1/lhs.30.issue-1.xml)  
 
 *Methis. Studia humaniora Estonica*, Vol. 38 (2026): "Special Issue on Youth", edited by Indrek Ojam and Marin Laak.  
