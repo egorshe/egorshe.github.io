@@ -3,7 +3,7 @@ layout: digest-entry
 title: "December 2026. Digest #14"
 date: "2026-12-15"
 tags: []
-draft: true
+draft: false
 locations:
   - title: "Conference: Eastern European Screen Media, Past and Present"
     city: "Cluj"
